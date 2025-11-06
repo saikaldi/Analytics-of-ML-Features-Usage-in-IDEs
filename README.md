@@ -67,7 +67,7 @@ pip install -r requirements.txt
 
 Run the analysis notebook:
 
-Open analysis.ipynb in VSCode or JetBrains Datalore.
+Open featureUsage.ipynb in VSCode or JetBrains Datalore.
 
 Make sure the dataset CSV is in the dataset/ folder.
 
